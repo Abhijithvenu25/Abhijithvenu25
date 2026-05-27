@@ -89,8 +89,8 @@ A lightweight API testing application inspired by Postman for handling HTTP oper
 
 ## 📬 Connect With Me
 
-- LinkedIn: [https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/abhijith-venu/)
-- GitHub: [https://github.com/YOUR_USERNAME](https://github.com/Abhijithvenu25/)
+- LinkedIn: [(https://www.linkedin.com/in/abhijith-venu/)]
+- GitHub: [https://github.com/Abhijithvenu25/]
 - Email: abhijithvenu25@gmail.com
 
 ---
